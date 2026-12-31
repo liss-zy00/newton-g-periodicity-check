@@ -1,6 +1,6 @@
 # Newton's G periodicity check
 
-**A well-known 2015 analysis says "constant G plus extra noise" beats a 5.9-year wave in the measurements of G by a factor of about e³⁰. That number comes from a prior left out of the code. With the prior included, the two models are tied. The wave is still not needed, but the data of the time did not reject it.**
+**A well-known 2015 analysis says "constant G plus extra noise" beats a 5.9-year wave in the measurements of G by a factor of about e³⁰. That number comes from a prior left out of the code. With the prior included, the two models are tied. The wave is still not needed, but the data of the time did not reject it. The author of the 2015 analysis has [confirmed the error](https://github.com/mattpitkin/periodicG/issues/1).**
 
 Laboratories disagree on the gravitational constant G by far more than their error bars. In 2015, [Anderson et al.](https://arxiv.org/abs/1504.06604) proposed that the values follow a wave of 5.9 years. [Pitkin](https://arxiv.org/abs/1505.06725) answered with a Bayesian comparison of four models and a [public notebook](https://github.com/mattpitkin/periodicG), which made this check possible. Anderson et al. [replied](https://arxiv.org/abs/1508.00532) that they could not reproduce his result and suspected an error, without saying where.
 
@@ -51,11 +51,11 @@ Python 3 and numpy. The data are inside the scripts.
 
 - Gunapati et al. ([arXiv:1803.06473](https://arxiv.org/abs/1803.06473)) computed the same evidences in 2018 with other software and also found similar values for H2 and H4. They did not comment on the difference from e³⁰.
 - Desai ([arXiv:1607.03845](https://arxiv.org/abs/1607.03845)) found no need for a wave with other statistical methods. This check does not affect that work.
-- No correction of the 2015 comment was found on arXiv, on the web or in the notebook's repository as of 31 December 2026.
+- No earlier correction of the 2015 comment was found on arXiv, on the web or in the notebook's repository. After our report, the author said they will consider correcting the arXiv version.
 
 ## Limits
 
-- Independent work, not peer reviewed. The author of the notebook has not confirmed it yet.
+- Independent work, not peer reviewed. The author of the notebook confirmed on 31 December 2026 that the term is missing and that the corrected numbers look right ([issue 1](https://github.com/mattpitkin/periodicG/issues/1)). Finding 4 and the finer grids were not part of that exchange.
 - The notebook sets a wide range for the period. A narrow range around 5.9 years, chosen in advance, would favour the wave more.
 - For the second data set, the notebook keeps prior ranges taken from the first one. This was kept.
 - HUST publishes only the year of each campaign. If its apparatus had an unknown fixed offset, the smaller wave with corrected dates could still fit the data for well-chosen dates.
