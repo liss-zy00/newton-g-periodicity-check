@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Newton's G periodicity check: a missing prior in the Bayesian comparison of 2015"
+message: "If you use this work, please cite this repository and the papers listed in the README."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/newton-g-periodicity-check"
+license: MIT
+date-released: 2026-12-31

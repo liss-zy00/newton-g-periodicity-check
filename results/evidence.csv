@@ -1,0 +1,17 @@
+data,prior,model,ln_Z_notebook,ln_Z_here_term_missing,ln_Z_here_term_included
+Anderson,Jeffreys,H1,228.74,228.74,228.74
+Anderson,Jeffreys,H2,361.20,361.20,361.20
+Anderson,Jeffreys,H3,330.92,330.92,361.75
+Anderson,Jeffreys,H4,331.26,331.26,362.09
+Anderson,uniform,H1,228.74,228.74,228.74
+Anderson,uniform,H2,361.39,361.39,361.39
+Anderson,uniform,H3,331.40,331.40,362.23
+Anderson,uniform,H4,330.61,330.61,361.44
+Schlamminger,Jeffreys,H1,371.18,371.18,371.18
+Schlamminger,Jeffreys,H2,511.37,511.37,511.37
+Schlamminger,Jeffreys,H3,436.97,436.97,467.80
+Schlamminger,Jeffreys,H4,481.46,481.46,512.29
+Schlamminger,uniform,H1,371.18,371.18,371.18
+Schlamminger,uniform,H2,511.36,511.36,511.36
+Schlamminger,uniform,H3,436.96,436.96,467.79
+Schlamminger,uniform,H4,480.81,480.81,511.64

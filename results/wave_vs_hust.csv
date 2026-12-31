@@ -1,0 +1,15 @@
+curve,method,years,G_measured_1e-11,sigma,curve_min,curve_max
+Anderson 2015,swing,2014,6.674187,0.000095,6.67385,6.67529
+Anderson 2015,swing,2015,6.674237,0.000219,6.67246,6.67385
+Anderson 2015,swing,2016,6.674270,0.000094,6.67228,6.67255
+Anderson 2015,swing,2017,6.674061,0.000116,6.67255,6.67403
+Anderson 2015,rotating,2014-15,6.674534,0.000095,6.67246,6.67529
+Anderson 2015,rotating,2016,6.674375,0.000083,6.67228,6.67255
+Anderson 2015,rotating,2017-18,6.674535,0.000078,6.67255,6.67458
+Schlamminger 2015 (corrected dates),swing,2014,6.674187,0.000095,6.67309,6.67417
+Schlamminger 2015 (corrected dates),swing,2015,6.674237,0.000219,6.67252,6.67309
+Schlamminger 2015 (corrected dates),swing,2016,6.674270,0.000094,6.67252,6.67304
+Schlamminger 2015 (corrected dates),swing,2017,6.674061,0.000116,6.67304,6.67412
+Schlamminger 2015 (corrected dates),rotating,2014-15,6.674534,0.000095,6.67252,6.67417
+Schlamminger 2015 (corrected dates),rotating,2016,6.674375,0.000083,6.67252,6.67304
+Schlamminger 2015 (corrected dates),rotating,2017-18,6.674535,0.000078,6.67304,6.67441
