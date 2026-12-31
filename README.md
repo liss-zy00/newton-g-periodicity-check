@@ -23,7 +23,7 @@ Values between −1 and 1 are a tie. This code reproduces all 16 values of ln Z 
 
 | Statement in the 2015 comment | With the prior included |
 |---|---|
-| Extra noise is needed | stands, by more than e¹³⁰ |
+| The quoted errors alone are not enough | stands, by more than e¹³⁰ |
 | The wave is not needed | stands: adding it does not improve the evidence |
 | With corrected dates, a wave without extra noise fails | stands, by about e⁴⁰ |
 | Noise is favoured over the wave by e³⁰ or more | falls: it is a tie |
