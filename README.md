@@ -1,12 +1,12 @@
 # Newton's G periodicity check
 
-**A well-known 2015 analysis says "constant G plus extra noise" beats a 5.9-year wave in the measurements of G by a factor of about e³⁰. That number comes from a prior left out of the code. With the prior included, the two models are tied. The wave is still not needed, but the data of the time did not reject it. The author of the 2015 analysis has [confirmed the error](https://github.com/mattpitkin/periodicG/issues/1).**
+**A well-known 2015 analysis says "constant G plus extra noise" beats a 5.9-year wave in the measurements of G by a factor of about e³⁰. That number comes from a prior left out of the code. With the prior included, the two models are tied. The wave is still not needed, but the data of the time did not reject it. The author of the 2015 analysis has [confirmed the error](https://github.com/mattpitkin/periodicG/issues/1) and [merged the correction](https://github.com/mattpitkin/periodicG/pull/2) into the notebook.**
 
 Laboratories disagree on the gravitational constant G by far more than their error bars. In 2015, [Anderson et al.](https://arxiv.org/abs/1504.06604) proposed that the values follow a wave of 5.9 years. [Pitkin](https://arxiv.org/abs/1505.06725) answered with a Bayesian comparison of four models and a [public notebook](https://github.com/mattpitkin/periodicG), which made this check possible. Anderson et al. [replied](https://arxiv.org/abs/1508.00532) that they could not reproduce his result and suspected an error, without saying where.
 
 ## Findings
 
-**1. The prior on the mean value of G is missing from the two models with a wave.** The term is `logpriormuG`. The notebook adds it in cells 8, 11, 31 and 33 (no wave) and leaves it out in cells 14, 17, 35 and 37 (wave), counting from 0. The notebook's own formulas for those two models include it.
+**1. The prior on the mean value of G is missing from the two models with a wave.** The term is `logpriormuG`. The 2015 notebook adds it in cells 8, 11, 31 and 33 (no wave) and leaves it out in cells 14, 17, 35 and 37 (wave), counting from 0. The notebook's own formulas for those two models include it.
 
 The term is worth +30.8 in ln Z. Leaving it out lowers both wave models by that amount.
 
@@ -51,7 +51,7 @@ Python 3 and numpy. The data are inside the scripts.
 
 - Gunapati et al. ([arXiv:1803.06473](https://arxiv.org/abs/1803.06473)) computed the same evidences in 2018 with other software and also found similar values for H2 and H4. They did not comment on the difference from e³⁰.
 - Desai ([arXiv:1607.03845](https://arxiv.org/abs/1607.03845)) found no need for a wave with other statistical methods. This check does not affect that work.
-- No earlier correction of the 2015 comment was found on arXiv, on the web or in the notebook's repository. After our report, the author said they will consider correcting the arXiv version.
+- No earlier correction of the 2015 comment was found on arXiv, on the web or in the notebook's repository. After our report, the author merged our fix into the notebook on 2 January 2027 and said they will consider correcting the arXiv version.
 
 ## Limits
 
